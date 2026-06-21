@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Builder — Invitee</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💌</text></svg>">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/darkmode.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo"><span class="logo-mark"><i class="fa-solid fa-envelope-open-text"></i></span>Invitee</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="templates.html">Templates</a>
+      <a href="builder.html" class="active">Create</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" data-theme-toggle title="Toggle dark mode">
+        <i class="fa-solid fa-sun icon-sun"></i><i class="fa-solid fa-moon icon-moon"></i>
+      </button>
+      <button class="btn-icon nav-toggle" title="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav">
+  <div class="mobile-nav-head">
+    <span class="nav-logo"><span class="logo-mark"><i class="fa-solid fa-envelope-open-text"></i></span>Invitee</span>
+    <button class="btn-icon mobile-nav-close"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="templates.html">Templates</a>
+  <a href="builder.html">Create</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div class="builder-layout">
+  <!-- LEFT PANEL -->
+  <aside class="builder-panel">
+    <div class="field-group">
+      <label>Template</label>
+      <select id="fieldTemplate"></select>
+    </div>
+
+    <div class="builder-tabs">
+      <div class="builder-tab active" data-tab="tabContent">Content</div>
+      <div class="builder-tab" data-tab="tabStyle">Style</div>
+      <div class="builder-tab" data-tab="tabPhoto">Photo</div>
+    </div>
+
+    <div class="builder-panel-section" id="tabContent">
+      <div class="field-group"><label>Title / Heading</label><input type="text" id="fieldTitle" placeholder="The Wedding of"></div>
+      <div class="field-group"><label>Names</label><input type="text" id="fieldNames" placeholder="Agsa & Hamza"></div>
+      <div class="field-group"><label>Date</label><input type="date" id="fieldDate"></div>
+      <div class="field-group"><label>Time</label><input type="time" id="fieldTime"></div>
+      <div class="field-group"><label>Address</label><input type="text" id="fieldAddress" placeholder="Grand Hall, City Center"></div>
+      <div class="field-group"><label>Description</label><textarea id="fieldDescription" placeholder="A short message for your guests..."></textarea></div>
+    </div>
+
+    <div class="builder-panel-section" id="tabStyle" style="display:none;">
+      <div class="field-group">
+        <label>Font</label>
+        <select id="fieldFont"></select>
+      </div>
+      <div class="field-group">
+        <label>Font Size</label>
+        <div class="range-row"><input type="range" id="fieldFontSize" min="16" max="40" value="26"><span>Aa</span></div>
+      </div>
+      <div class="field-group">
+        <label>Text Color</label>
+        <div class="color-row"><input type="color" id="fieldTextColor" value="#221f33"></div>
+      </div>
+      <div class="field-group">
+        <label>Background Color</label>
+        <div class="color-row"><input type="color" id="fieldBgColor" value="#faf9f6"></div>
+        <div class="swatch-row" style="margin-top:10px;">
+          <span class="swatch" data-bg="#15131f" style="background:#15131f"></span>
+          <span class="swatch" data-bg="#faf9f6" style="background:#faf9f6"></span>
+          <span class="swatch" data-bg="#0e3b34" style="background:#0e3b34"></span>
+          <span class="swatch" data-bg="#fdf0f1" style="background:#fdf0f1"></span>
+          <span class="swatch" data-bg="#1b1330" style="background:#1b1330"></span>
+          <span class="swatch" data-bg="#eef7f7" style="background:#eef7f7"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="builder-panel-section" id="tabPhoto" style="display:none;">
+      <div class="field-group">
+        <label>Upload Photo</label>
+        <div class="upload-zone" id="uploadZone">
+          <i class="fa-solid fa-cloud-arrow-up"></i>
+          Click to upload an image
+        </div>
+        <input type="file" id="photoUpload" accept="image/*" style="display:none;">
+      </div>
+    </div>
+  </aside>
+
+  <!-- STAGE -->
+  <main class="builder-stage">
+    <div class="builder-canvas-wrap">
+      <div id="invitationCanvas"></div>
+    </div>
+    <div class="builder-stage-actions">
+      <button class="btn btn-secondary" id="btnDownloadPNG"><i class="fa-solid fa-image"></i> Download PNG</button>
+      <button class="btn btn-secondary" id="btnDownloadPDF"><i class="fa-solid fa-file-pdf"></i> Download PDF</button>
+      <button class="btn btn-primary" id="btnGoPreview"><i class="fa-solid fa-eye"></i> Preview &amp; Share</button>
+    </div>
+  </main>
+</div>
+
+<script src="js/templates.js"></script>
+<script src="js/darkmode.js"></script>
+<script src="js/app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/builder.js"></script>
+</body>
+</html>

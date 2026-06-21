@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invitee — Create Beautiful Digital Invitations</title>
+<meta name="description" content="Design, customize and share premium digital invitations with QR codes. Free, fast, and fully online.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/darkmode.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo"><span class="logo-mark"><i class="fa-solid fa-envelope-open-text"></i></span>Invitee</a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="templates.html">Templates</a>
+      <a href="builder.html">Create</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" data-theme-toggle title="Toggle dark mode">
+        <i class="fa-solid fa-sun icon-sun"></i><i class="fa-solid fa-moon icon-moon"></i>
+      </button>
+      <a href="builder.html" class="btn btn-primary btn-sm">Create Invitation</a>
+      <button class="btn-icon nav-toggle" title="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav">
+  <div class="mobile-nav-head">
+    <span class="nav-logo"><span class="logo-mark"><i class="fa-solid fa-envelope-open-text"></i></span>Invitee</span>
+    <button class="btn-icon mobile-nav-close"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="templates.html">Templates</a>
+  <a href="builder.html">Create</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><i class="fa-solid fa-sparkles"></i> 100% Free to Start</span>
+      <h1>Create Beautiful <span class="accent">Digital Invitations</span> in Minutes</h1>
+      <p>Customize, share, and generate QR codes for your events — weddings, birthdays, graduations and more. No design skills needed.</p>
+      <div class="hero-actions">
+        <a href="builder.html" class="btn btn-primary">Create Invitation <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="templates.html" class="btn btn-secondary">Browse Templates</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>20+</strong><span>Templates</span></div>
+        <div><strong>7</strong><span>Categories</span></div>
+        <div><strong>100%</strong><span>Free Tools</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="mock-laptop">
+        <div class="screen" id="heroLaptopScreen"></div>
+      </div>
+      <div class="mock-phone">
+        <div class="screen" id="heroPhoneScreen"></div>
+      </div>
+      <div class="float-card fc1"><span class="dot"></span> QR Code Ready</div>
+      <div class="float-card fc2"><i class="fa-solid fa-download" style="color:var(--color-primary-600)"></i> Download as PDF</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Invitee</span>
+      <h2>Everything you need to invite in style</h2>
+      <p>A complete toolkit for crafting and sharing invitations — entirely in your browser.</p>
+    </div>
+    <div class="features-grid stagger">
+      <div class="feature-card"><div class="feature-icon"><i class="fa-solid fa-palette"></i></div><h3>Beautiful Templates</h3><p>20+ professionally designed templates across weddings, birthdays, baby showers and more.</p></div>
+      <div class="feature-card"><div class="feature-icon"><i class="fa-solid fa-qrcode"></i></div><h3>QR Codes</h3><p>Generate scannable QR codes instantly so guests can view your invitation on the go.</p></div>
+      <div class="feature-card"><div class="feature-icon"><i class="fa-solid fa-file-pdf"></i></div><h3>Download as PDF</h3><p>Export print-ready PDF invitations for physical sharing or printing.</p></div>
+      <div class="feature-card"><div class="feature-icon"><i class="fa-solid fa-image"></i></div><h3>Download as Image</h3><p>Save your invitation as a high-resolution PNG for social media or messaging apps.</p></div>
+      <div class="feature-card"><div class="feature-icon"><i class="fa-solid fa-mobile-screen"></i></div><h3>Mobile Friendly</h3><p>Design and view invitations beautifully on any device — phone, tablet or desktop.</p></div>
+      <div class="feature-card"><div class="feature-icon"><i class="fa-solid fa-share-nodes"></i></div><h3>Easy Sharing</h3><p>Share a link directly, copy it, or post straight to your favorite social platform.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section style="background:var(--color-bg-soft);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Simple Process</span>
+      <h2>How it works</h2>
+      <p>From blank page to ready-to-share invitation in four easy steps.</p>
+    </div>
+    <div class="steps-grid stagger">
+      <div class="step"><div class="step-num">1</div><h3>Choose a Template</h3><p>Pick from 20+ designs across every occasion.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>Customize</h3><p>Edit text, fonts, colors and photos live.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>Generate QR Code</h3><p>Create a scannable code in one click.</p></div>
+      <div class="step"><div class="step-num">4</div><h3>Share</h3><p>Download, print, or send the link to guests.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2>Start free, upgrade later</h2>
+      <p>No credit card required to create your first invitation.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card reveal">
+        <h3>Free</h3>
+        <div class="price">$0<span>/forever</span></div>
+        <p>Everything you need to get started.</p>
+        <ul class="price-list">
+          <li><i class="fa-solid fa-circle-check"></i> Unlimited previews</li>
+          <li><i class="fa-solid fa-circle-check"></i> Basic templates</li>
+          <li><i class="fa-solid fa-circle-check"></i> QR code generation</li>
+          <li><i class="fa-solid fa-circle-check"></i> PNG &amp; PDF downloads</li>
+        </ul>
+        <a href="builder.html" class="btn btn-secondary btn-block">Get Started</a>
+      </div>
+      <div class="price-card featured reveal reveal-delay-1">
+        <span class="price-badge">Coming Soon</span>
+        <h3>Premium</h3>
+        <div class="price">$9<span>/month</span></div>
+        <p>For unforgettable events.</p>
+        <ul class="price-list">
+          <li><i class="fa-solid fa-circle-check"></i> Premium templates</li>
+          <li><i class="fa-solid fa-circle-check"></i> RSVP tracking</li>
+          <li><i class="fa-solid fa-circle-check"></i> Guest analytics</li>
+          <li><i class="fa-solid fa-circle-check"></i> Custom domains</li>
+        </ul>
+        <button class="btn btn-secondary btn-block" disabled style="opacity:.85;">Notify Me</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section style="background:var(--color-bg-soft);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Loved by Hosts</span>
+      <h2>What our users say</h2>
+    </div>
+    <div class="testi-grid stagger">
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p>"Invitee made our wedding invites look like they cost a fortune. Guests kept asking which designer we used!"</p><div class="testi-author"><div class="testi-avatar">S</div><div><strong>Sara M.</strong><span>Bride, Cairo</span></div></div></div>
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p>"The QR code feature was a game changer for our conference. Check-in was effortless."</p><div class="testi-author"><div class="testi-avatar">O</div><div><strong>Omar K.</strong><span>Event Organizer</span></div></div></div>
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p>"So easy to use on my phone. I built my daughter's birthday invite in ten minutes."</p><div class="testi-author"><div class="testi-avatar">L</div><div><strong>Layla H.</strong><span>Parent</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open"><div class="faq-q"><span>Is Invitee really free?</span><i class="fa-solid fa-plus"></i></div><div class="faq-a"><p>Yes — all core features including templates, QR codes and downloads are free to use.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><span>Do I need an account to create an invitation?</span><i class="fa-solid fa-plus"></i></div><div class="faq-a"><p>No sign-up is required. Everything runs locally in your browser.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><span>Can guests RSVP through Invitee?</span><i class="fa-solid fa-plus"></i></div><div class="faq-a"><p>RSVP tracking is coming soon as part of our Premium plan.</p></div></div>
+      <div class="faq-item"><div class="faq-q"><span>What formats can I download my invitation in?</span><i class="fa-solid fa-plus"></i></div><div class="faq-a"><p>You can export as a high-resolution PNG image or a print-ready PDF.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="container">
+    <div class="reveal" style="background:var(--gradient-primary);border-radius:var(--radius-xl);padding:64px 40px;text-align:center;color:#fff;">
+      <h2 style="color:#fff;margin-bottom:14px;">Ready to create your invitation?</h2>
+      <p style="color:rgba(255,255,255,.85);max-width:480px;margin:0 auto 28px;">Join thousands of hosts crafting beautiful digital invitations every month.</p>
+      <a href="builder.html" class="btn" style="background:#fff;color:var(--color-primary-700);">Start Designing Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="nav-logo"><span class="logo-mark"><i class="fa-solid fa-envelope-open-text"></i></span>Invitee</span>
+        <p>Beautiful, premium digital invitations — designed in minutes, shared in seconds.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Product</h4><ul><li><a href="templates.html">Templates</a></li><li><a href="builder.html">Builder</a></li><li><a href="index.html#pricing">Pricing</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Help Center</a></li><li><a href="contact.html">FAQ</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Invitee. All rights reserved.</span>
+      <span>Made with <i class="fa-solid fa-heart" style="color:var(--color-accent-rose)"></i> for hosts everywhere</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/templates.js"></script>
+<script src="js/darkmode.js"></script>
+<script src="js/app.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', ()=>{
+    const sample = getTemplateById('floral-wedding');
+    const sample2 = getTemplateById('luxury-gold-wedding');
+    const l = document.getElementById('heroLaptopScreen');
+    const p = document.getElementById('heroPhoneScreen');
+    if(l) l.innerHTML = renderTemplateThumb(sample, {names:'Agsa & Hamza', date:'2024-08-24'});
+    if(p) p.innerHTML = renderTemplateThumb(sample2, {names:'Agsa & Hamza', date:'2024-08-24'});
+  });
+</script>
+</body>
+</html>

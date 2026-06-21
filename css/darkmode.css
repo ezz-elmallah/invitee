@@ -1,0 +1,28 @@
+/* ===========================================================
+   INVITEE — Dark Mode Enhancements
+   Most theme tokens are handled via [data-theme="dark"] in style.css.
+   This file covers toggle UI + extra contrast fixes.
+=========================================================== */
+
+.theme-toggle{
+  width:44px;height:44px;border-radius:50%;
+  background:var(--color-surface);border:1.5px solid var(--color-border);
+  display:flex;align-items:center;justify-content:center;
+  position:relative;transition:all .3s var(--ease);
+}
+.theme-toggle:hover{border-color:var(--color-primary-300);transform:translateY(-2px);}
+.theme-toggle i{position:absolute;transition:opacity .3s var(--ease), transform .4s var(--ease);}
+.theme-toggle .icon-sun{opacity:1;transform:rotate(0deg) scale(1);color:#d4af37;}
+.theme-toggle .icon-moon{opacity:0;transform:rotate(-90deg) scale(.5);color:var(--color-primary-400);}
+[data-theme="dark"] .theme-toggle .icon-sun{opacity:0;transform:rotate(90deg) scale(.5);}
+[data-theme="dark"] .theme-toggle .icon-moon{opacity:1;transform:rotate(0deg) scale(1);}
+
+[data-theme="dark"] .navbar{box-shadow:0 1px 0 rgba(255,255,255,.04);}
+[data-theme="dark"] .tpl-fav{background:rgba(28,25,41,.85);color:var(--color-ink-400);}
+[data-theme="dark"] .price-badge,[data-theme="dark"] .tpl-badge{color:#15131f;}
+[data-theme="dark"] img.invert-on-dark{filter:invert(1) brightness(1.1);}
+[data-theme="dark"] ::selection{background:var(--color-primary-600);color:#fff;}
+::selection{background:var(--color-primary-200);color:var(--color-ink-900);}
+
+[data-theme="dark"] .float-card{background:var(--color-surface);}
+[data-theme="dark"] .mock-laptop,[data-theme="dark"] .mock-phone{box-shadow:0 24px 64px rgba(0,0,0,.6);}

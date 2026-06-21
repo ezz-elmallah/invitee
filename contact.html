@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Invitee</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💌</text></svg>">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/darkmode.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo"><span class="logo-mark"><i class="fa-solid fa-envelope-open-text"></i></span>Invitee</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="templates.html">Templates</a>
+      <a href="builder.html">Create</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" data-theme-toggle title="Toggle dark mode"><i class="fa-solid fa-sun icon-sun"></i><i class="fa-solid fa-moon icon-moon"></i></button>
+      <a href="builder.html" class="btn btn-primary btn-sm">Create Invitation</a>
+      <button class="btn-icon nav-toggle" title="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav">
+  <div class="mobile-nav-head">
+    <span class="nav-logo"><span class="logo-mark"><i class="fa-solid fa-envelope-open-text"></i></span>Invitee</span>
+    <button class="btn-icon mobile-nav-close"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="templates.html">Templates</a>
+  <a href="builder.html">Create</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div class="page-header">
+  <div class="container">
+    <span class="eyebrow"><i class="fa-solid fa-envelope"></i> Get in Touch</span>
+    <h1>We'd love to hear from you</h1>
+  </div>
+</div>
+
+<section>
+  <div class="container contact-grid">
+    <div class="form-card reveal">
+      <h2 style="margin-bottom:24px;">Send a message</h2>
+      <form id="contactForm">
+        <div class="field-group"><label>Your Name</label><input type="text" required placeholder="Jane Doe"></div>
+        <div class="field-group"><label>Email Address</label><input type="text" required placeholder="jane@example.com"></div>
+        <div class="field-group"><label>Message</label><textarea required placeholder="How can we help?" style="min-height:140px;"></textarea></div>
+        <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+    <div class="reveal reveal-delay-1">
+      <div class="info-card"><div class="feature-icon" style="margin-bottom:0;"><i class="fa-solid fa-envelope"></i></div><div><strong>Email</strong><p style="font-size:.9rem;">hello@invitee.app</p></div></div>
+      <div class="info-card"><div class="feature-icon" style="margin-bottom:0;"><i class="fa-solid fa-clock"></i></div><div><strong>Response Time</strong><p style="font-size:.9rem;">Usually within 24 hours</p></div></div>
+      <div class="info-card"><div class="feature-icon" style="margin-bottom:0;"><i class="fa-solid fa-circle-question"></i></div><div><strong>Need quick answers?</strong><p style="font-size:.9rem;">Check our <a href="index.html#faq" style="color:var(--color-primary-600);font-weight:700;">FAQ section</a> first.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom"><span>&copy; 2024 Invitee. All rights reserved.</span></div>
+  </div>
+</footer>
+
+<script src="js/templates.js"></script>
+<script src="js/darkmode.js"></script>
+<script src="js/app.js"></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit', (e)=>{
+  e.preventDefault();
+  showToast('Message sent! We\'ll be in touch soon.', 'fa-check');
+  e.target.reset();
+});
+</script>
+</body>
+</html>
